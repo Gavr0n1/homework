@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style/style.css" />
+    <title>Формы ввода</title>
+  </head>
+  <body>
+    <form class="form">
+      <fieldset class="field">
+        <legend class="legend">Личные данные</legend>
+
+        <label for="name" class="lab">Ваше имя</label>
+        <input class="input" id="name" type="text" required placeholder="Имя" />
+
+        <label for="number" class="lab">Ваш возраст</label>
+        <input
+          class="input"
+          id="number"
+          type="number"
+          required
+          placeholder="Возраст"
+        />
+
+        <label for="tel" class="lab">Номер телефона</label>
+        <input
+          class="input"
+          id="tel"
+          type="tel"
+          inputmode="numeric"
+          required
+          placeholder="Номер телефона"
+        />
+
+        <label for="mail" class="lab">Электронная почта</label>
+        <input
+          class="input"
+          id="mail"
+          type="email"
+          required
+          placeholder="Почта"
+        />
+      </fieldset>
+      <fieldset class="field-2">
+        <label for="textarea" class="lab">Сообщение</label>
+        <textarea
+          class="textarea"
+          id="textarea"
+          required
+          placeholder="Ваше сообщене"
+        ></textarea>
+      </fieldset>
+      <label for="check" class="check">Принять правила</label>
+      <input id="check" type="checkbox" />
+      <button type="submit" class="button">Отправить</button>
+    </form>
+  </body>
+</html>

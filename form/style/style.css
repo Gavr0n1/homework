@@ -1,0 +1,64 @@
+body {
+  font-family: sans-serif;
+}
+
+form {
+  border: 3px solid #0dd81a;
+  border-radius: 10px;
+  padding: 5px;
+  max-width: 255px;
+  margin: 10px;
+}
+
+.field {
+  border: none;
+  margin: 10px 10px 0 10px;
+}
+.field-2 {
+  border: none;
+  margin-left: 10px;
+}
+
+.legend {
+  padding: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  background-color: rgb(125, 198, 121);
+  font-style: italic;
+}
+.lab {
+  display: block;
+  color: #ce621f;
+  font-style: italic;
+}
+
+.input {
+  min-width: 200px;
+  padding: 5px;
+  border: 3px solid #0dd81a;
+  border-radius: 10px;
+}
+.textarea {
+  min-width: 200px;
+  max-width: 200px;
+  max-height: 210px;
+  padding: 5px;
+  border: 3px solid #0dd81a;
+  border-radius: 10px;
+}
+.check {
+  margin-left: 20px;
+  font-weight: bold;
+  font-style: italic;
+}
+.button {
+  cursor: pointer;
+  margin: 10px 0 10px 80px;
+  background-color: rgb(125, 198, 121);
+  border-radius: 5px;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+}
